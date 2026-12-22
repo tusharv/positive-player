@@ -25,7 +25,7 @@ const HANDLES = {
   Talks: ['TED'],
   Space: ['NASA'],
   Kitchen: ['bingingwithbabish'],
-  Craft: ['ILikeToMakeStuff'],
+  'Art and Craft for Kids': ['ArtForKidsHub'],
   'Classic Music': ['SmithsonianFolkways'],
   'Good News': ['thehappybroadcast'],
   Rain: ['RelaxingWhiteNoise'],

@@ -20,3 +20,15 @@ The complete pre-refresh state is in `2026-10-21-before-refresh/`. Consult `2026
 The complete lists for all 125 channels are backed up in `2026-11-23-before-refresh/`, ahead of the week of 30 November–6 December 2026. The archive was verified against every current channel list.
 
 The refresh could not fetch YouTube metadata because DNS resolution for `www.googleapis.com` failed (`ENOTFOUND`). No channel lists changed. `refresh-attempt.json` records the failed attempt; the previous published audit remains unchanged. Retry `npm run refresh:weekly` when network access is available, using its default timestamp to preserve this archive.
+
+## 22 December 2026 refresh
+
+The complete pre-refresh state is in `2026-12-22T06-16-36-757Z/`. The archive was verified against every channel list that was live before this refresh. See [the audit](../content-audit-2026-12-22.md) for additions, removals, and unresolved shortfalls.
+
+## 22 December 2026 Bollywood New Year week
+
+The previous Bollywood list is in `2026-12-22-bollywood-before-new-year/`. Channel 001 now schedules official party jukeboxes, New Year dance songs, and Best of 2026 video collections into the current broadcast window, then continues through the existing video-song library.
+
+## 22 December 2026 Channel 017 kids art and craft
+
+The previous Craft list is in `2026-12-22-craft-before-kids-art/`. Channel 017 is now Art and Craft for Kids, with drawing lessons, paper crafts, and vacation activities from kids art and activity publishers.

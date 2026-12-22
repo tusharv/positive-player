@@ -6,11 +6,11 @@ export const CURATED_PROGRAMS: Partial<Record<string, {
   load: () => Promise<CatalogItem[]>
 }>> = {
   "Bollywood": {
-    version: '438a3733be241676',
+    version: '5aae06bb44f4ad87',
     load: () => import('./programs/001.json').then(m => m.default),
   },
   "Cricket": {
-    version: 'cd6474b4481c10e6',
+    version: 'aee5f7b6afec6524',
     load: () => import('./programs/002.json').then(m => m.default),
   },
   "Jungle Book": {
@@ -30,19 +30,19 @@ export const CURATED_PROGRAMS: Partial<Record<string, {
     load: () => import('./programs/006.json').then(m => m.default),
   },
   "Mahabharat": {
-    version: '0569140909c6dfbe',
+    version: 'a9d44982fc8d6d9c',
     load: () => import('./programs/007.json').then(m => m.default),
   },
   "Animals": {
-    version: '6e82f21452ac8444',
+    version: 'f6e6c245810107e0',
     load: () => import('./programs/008.json').then(m => m.default),
   },
   "Street Food": {
-    version: 'fa03a12275be1a7f',
+    version: 'e3d9ea9dba6f2d6c',
     load: () => import('./programs/009.json').then(m => m.default),
   },
   "Space": {
-    version: 'e9b94487abf7238e',
+    version: 'ea605bbc64bb678f',
     load: () => import('./programs/010.json').then(m => m.default),
   },
   "Football": {
@@ -58,27 +58,27 @@ export const CURATED_PROGRAMS: Partial<Record<string, {
     load: () => import('./programs/013.json').then(m => m.default),
   },
   "Dogs": {
-    version: 'd8e1ac702a6d3b16',
+    version: 'd26d695865cbd381',
     load: () => import('./programs/014.json').then(m => m.default),
   },
   "Kitchen": {
-    version: '4d7e42dbb9391a62',
+    version: 'd9f6fc1ee8d5b794',
     load: () => import('./programs/015.json').then(m => m.default),
   },
   "Formula": {
     version: '6ccd7a5908233e1b',
     load: () => import('./programs/016.json').then(m => m.default),
   },
-  "Craft": {
-    version: 'ee8af245e5452907',
+  "Art and Craft for Kids": {
+    version: '72e66695a6972d87',
     load: () => import('./programs/017.json').then(m => m.default),
   },
   "Good News": {
-    version: 'b58e24a430574022',
+    version: 'e3b238dc98e985db',
     load: () => import('./programs/018.json').then(m => m.default),
   },
   "Safari": {
-    version: '365c5395b8d9f550',
+    version: '3215a507df2a991e',
     load: () => import('./programs/019.json').then(m => m.default),
   },
   "Dance": {
@@ -86,39 +86,39 @@ export const CURATED_PROGRAMS: Partial<Record<string, {
     load: () => import('./programs/020.json').then(m => m.default),
   },
   "Olympics": {
-    version: '86eb8106dc3c04d7',
+    version: 'a224bba87a47df5d',
     load: () => import('./programs/021.json').then(m => m.default),
   },
   "Talks": {
-    version: '0bffed9b0177e6de',
+    version: 'df2f1ee36f8146f7',
     load: () => import('./programs/022.json').then(m => m.default),
   },
   "Cats": {
-    version: 'a58c90c2f7745510',
+    version: 'a7b82d48ee32f240',
     load: () => import('./programs/023.json').then(m => m.default),
   },
   "Circus": {
-    version: 'd60211b512ee5cbd',
+    version: '503b10de1e7bcd25',
     load: () => import('./programs/024.json').then(m => m.default),
   },
   "Nature": {
-    version: 'bc577d85ec518499',
+    version: 'd0833e39e70c22a0',
     load: () => import('./programs/025.json').then(m => m.default),
   },
   "Ocean": {
-    version: 'c1440540b5547c83',
+    version: '29b08bd83f2403ad',
     load: () => import('./programs/026.json').then(m => m.default),
   },
   "Lofi": {
-    version: 'ff8497e56fb456a9',
+    version: '654d4f0a67179afe',
     load: () => import('./programs/027.json').then(m => m.default),
   },
   "Classic Music": {
-    version: 'd43c0c34f9cb6c39',
+    version: 'ae61c720a38e2a71',
     load: () => import('./programs/028.json').then(m => m.default),
   },
   "Rain": {
-    version: '3d9cb89f679c9b02',
+    version: 'bafbd1ae6a7c4e27',
     load: () => import('./programs/029.json').then(m => m.default),
   },
   "Fireplace": {
@@ -126,27 +126,27 @@ export const CURATED_PROGRAMS: Partial<Record<string, {
     load: () => import('./programs/030.json').then(m => m.default),
   },
   "Forest": {
-    version: '90ebff3f7f388beb',
+    version: '1270ac24a5c2d1bb',
     load: () => import('./programs/031.json').then(m => m.default),
   },
   "Mountains": {
-    version: '603b490e64edac96',
+    version: '4f430956cf1bdf81',
     load: () => import('./programs/032.json').then(m => m.default),
   },
   "Desert": {
-    version: 'a5fcce29442cc30b',
+    version: '990380626bac2f6f',
     load: () => import('./programs/033.json').then(m => m.default),
   },
   "River": {
-    version: 'e27d9a0cfc8bc540',
+    version: 'c00125d46c2911b8',
     load: () => import('./programs/034.json').then(m => m.default),
   },
   "Falls": {
-    version: '131512b0b20dbd74',
+    version: '23d29760817d459d',
     load: () => import('./programs/035.json').then(m => m.default),
   },
   "Snow": {
-    version: 'e1211b57a1228ef1',
+    version: '625622237b53c98d',
     load: () => import('./programs/036.json').then(m => m.default),
   },
   "Aurora": {
@@ -154,19 +154,19 @@ export const CURATED_PROGRAMS: Partial<Record<string, {
     load: () => import('./programs/037.json').then(m => m.default),
   },
   "Clouds": {
-    version: '07fa41a2134238b0',
+    version: '5a8687dd86667683',
     load: () => import('./programs/038.json').then(m => m.default),
   },
   "Stars": {
-    version: '50ab4c87f52d6abc',
+    version: '61b3735992ca42e6',
     load: () => import('./programs/039.json').then(m => m.default),
   },
   "Aquarium": {
-    version: '847240caa83a315c',
+    version: '11f6b713af6eb3c2',
     load: () => import('./programs/040.json').then(m => m.default),
   },
   "Birds": {
-    version: 'bf2ed0862d3a3dd8',
+    version: 'eaceff3071eb2276',
     load: () => import('./programs/041.json').then(m => m.default),
   },
   "Whales": {
@@ -174,7 +174,7 @@ export const CURATED_PROGRAMS: Partial<Record<string, {
     load: () => import('./programs/042.json').then(m => m.default),
   },
   "Horses": {
-    version: 'ea64a10285d1ba08',
+    version: '5293aacdfcc20ee5',
     load: () => import('./programs/043.json').then(m => m.default),
   },
   "Pandas": {
@@ -190,7 +190,7 @@ export const CURATED_PROGRAMS: Partial<Record<string, {
     load: () => import('./programs/046.json').then(m => m.default),
   },
   "Reef": {
-    version: 'fb38793cd7a928b5',
+    version: 'f65789eb2966dc67',
     load: () => import('./programs/047.json').then(m => m.default),
   },
   "Piano": {
@@ -198,7 +198,7 @@ export const CURATED_PROGRAMS: Partial<Record<string, {
     load: () => import('./programs/048.json').then(m => m.default),
   },
   "Guitar": {
-    version: '41c5c720c8754af9',
+    version: '5246390e659f5825',
     load: () => import('./programs/049.json').then(m => m.default),
   },
   "Violin": {
@@ -206,19 +206,19 @@ export const CURATED_PROGRAMS: Partial<Record<string, {
     load: () => import('./programs/050.json').then(m => m.default),
   },
   "Choir": {
-    version: '3ace9d1ae6d976be',
+    version: '58897e403ac34b66',
     load: () => import('./programs/051.json').then(m => m.default),
   },
   "Ambient": {
-    version: 'd2024d7e361ddc86',
+    version: '8b89ac3e25e5b59d',
     load: () => import('./programs/052.json').then(m => m.default),
   },
   "Soul": {
-    version: 'cafbd7ad5f5092e2',
+    version: '43194fd067158646',
     load: () => import('./programs/053.json').then(m => m.default),
   },
   "Blues": {
-    version: 'eb61d0030052a48e',
+    version: '31d889fd290c19ff',
     load: () => import('./programs/054.json').then(m => m.default),
   },
   "Reggae": {
@@ -242,11 +242,11 @@ export const CURATED_PROGRAMS: Partial<Record<string, {
     load: () => import('./programs/059.json').then(m => m.default),
   },
   "Funk": {
-    version: '7de8fafbcd816569',
+    version: 'c1adc95f824b3523',
     load: () => import('./programs/060.json').then(m => m.default),
   },
   "Score": {
-    version: 'b2f3e922cd524730',
+    version: '8092ff197f0c8d38',
     load: () => import('./programs/061.json').then(m => m.default),
   },
   "Celtic": {
@@ -262,7 +262,7 @@ export const CURATED_PROGRAMS: Partial<Record<string, {
     load: () => import('./programs/064.json').then(m => m.default),
   },
   "Fado": {
-    version: '178c1f90af1442e8',
+    version: '77093dbd35871ac6',
     load: () => import('./programs/065.json').then(m => m.default),
   },
   "Gagaku": {
@@ -282,11 +282,11 @@ export const CURATED_PROGRAMS: Partial<Record<string, {
     load: () => import('./programs/069.json').then(m => m.default),
   },
   "Opera": {
-    version: 'cc8538405b823619',
+    version: '7d58223ce7e9ecde',
     load: () => import('./programs/070.json').then(m => m.default),
   },
   "Harp": {
-    version: '11ae46dc5c817571',
+    version: '181efc3206cefcc2',
     load: () => import('./programs/071.json').then(m => m.default),
   },
   "Flute": {
@@ -298,31 +298,31 @@ export const CURATED_PROGRAMS: Partial<Record<string, {
     load: () => import('./programs/073.json').then(m => m.default),
   },
   "Baking": {
-    version: 'd1f63e603ce29f13',
+    version: '76a8de969ce22699',
     load: () => import('./programs/074.json').then(m => m.default),
   },
   "Coffee": {
-    version: 'e375b9c02765fb7d',
+    version: 'cbed1bffde7dbd14',
     load: () => import('./programs/075.json').then(m => m.default),
   },
   "Tea": {
-    version: '5185311d413a234b',
+    version: '38678306dfbfb16c',
     load: () => import('./programs/076.json').then(m => m.default),
   },
   "Pasta": {
-    version: 'ccecff78ff374ccf',
+    version: '1fdb377c8e7f111c',
     load: () => import('./programs/077.json').then(m => m.default),
   },
   "Clay": {
-    version: '509e2296965e9b4b',
+    version: '4b3ac699421098bd',
     load: () => import('./programs/078.json').then(m => m.default),
   },
   "Wood": {
-    version: '6163b2536dd0e231',
+    version: '70aa15b1381c4792',
     load: () => import('./programs/079.json').then(m => m.default),
   },
   "Glass": {
-    version: '26f8a2c1501d0cdb',
+    version: '3591c323ae05cf12',
     load: () => import('./programs/080.json').then(m => m.default),
   },
   "Ink": {
@@ -334,7 +334,7 @@ export const CURATED_PROGRAMS: Partial<Record<string, {
     load: () => import('./programs/082.json').then(m => m.default),
   },
   "Yarn": {
-    version: '7d7d3334a5dde513',
+    version: 'a938fa11d12d2a89',
     load: () => import('./programs/083.json').then(m => m.default),
   },
   "Paper": {
@@ -342,11 +342,11 @@ export const CURATED_PROGRAMS: Partial<Record<string, {
     load: () => import('./programs/084.json').then(m => m.default),
   },
   "Paris": {
-    version: 'c69c78b9dbc0fde4',
+    version: 'abe4a8e1d578d94b',
     load: () => import('./programs/085.json').then(m => m.default),
   },
   "Venice": {
-    version: '8084de68a10b3680',
+    version: 'eb9a9fbeb014818d',
     load: () => import('./programs/086.json').then(m => m.default),
   },
   "Kyoto": {
@@ -358,11 +358,11 @@ export const CURATED_PROGRAMS: Partial<Record<string, {
     load: () => import('./programs/088.json').then(m => m.default),
   },
   "Havana": {
-    version: '01bb847d01c1d69b',
+    version: '6cd4e3bc3fabde35',
     load: () => import('./programs/089.json').then(m => m.default),
   },
   "Seoul": {
-    version: 'bcf58b3a825bda46',
+    version: '22211dcb13b85db7',
     load: () => import('./programs/090.json').then(m => m.default),
   },
   "Cairo": {
@@ -370,7 +370,7 @@ export const CURATED_PROGRAMS: Partial<Record<string, {
     load: () => import('./programs/091.json').then(m => m.default),
   },
   "Andes": {
-    version: '4afd763735087f13',
+    version: '5e48e23845f54f30',
     load: () => import('./programs/092.json').then(m => m.default),
   },
   "Iceland": {
@@ -378,19 +378,19 @@ export const CURATED_PROGRAMS: Partial<Record<string, {
     load: () => import('./programs/093.json').then(m => m.default),
   },
   "Kerala": {
-    version: '8ab3ddb0c5871ec9',
+    version: 'aa7ab1a19076c677',
     load: () => import('./programs/094.json').then(m => m.default),
   },
   "Lisbon": {
-    version: '33cbc55a4b977172',
+    version: 'd6f80c1f3a56522f',
     load: () => import('./programs/095.json').then(m => m.default),
   },
   "Yoga": {
-    version: 'dc12109fb6f1b347',
+    version: '52a02030fe9187ed',
     load: () => import('./programs/096.json').then(m => m.default),
   },
   "Still": {
-    version: 'caa0d170f6eff767',
+    version: '8c5d18784fd4dd16',
     load: () => import('./programs/097.json').then(m => m.default),
   },
   "Tai Chi": {
@@ -398,19 +398,19 @@ export const CURATED_PROGRAMS: Partial<Record<string, {
     load: () => import('./programs/098.json').then(m => m.default),
   },
   "Museum": {
-    version: '439005da284d54f4',
+    version: '0263122f116757b9',
     load: () => import('./programs/099.json').then(m => m.default),
   },
   "Buildings": {
-    version: 'cce5d22e0b06fbec',
+    version: '574d5427c74e80f6',
     load: () => import('./programs/100.json').then(m => m.default),
   },
   "History": {
-    version: '42c82dde2d51d9ec',
+    version: '0f7cbc5b206fb426',
     load: () => import('./programs/101.json').then(m => m.default),
   },
   "Rocks": {
-    version: '32710dc2f4cadec2',
+    version: '032d7dcb3610bedc',
     load: () => import('./programs/102.json').then(m => m.default),
   },
   "Words": {
@@ -418,11 +418,11 @@ export const CURATED_PROGRAMS: Partial<Record<string, {
     load: () => import('./programs/103.json').then(m => m.default),
   },
   "Chess": {
-    version: '5dde52ac972565fe',
+    version: '3f901b5b70066d45',
     load: () => import('./programs/104.json').then(m => m.default),
   },
   "Gardens": {
-    version: '9347a8e06bac7e9b',
+    version: '0d05d7b22fdb3754',
     load: () => import('./programs/105.json').then(m => m.default),
   },
   "Trains": {
@@ -430,15 +430,15 @@ export const CURATED_PROGRAMS: Partial<Record<string, {
     load: () => import('./programs/106.json').then(m => m.default),
   },
   "Sailing": {
-    version: 'aa89c7d3722b3474',
+    version: '653fa24eef3c10f7',
     load: () => import('./programs/107.json').then(m => m.default),
   },
   "Tennis": {
-    version: 'de2b564e021bd2cc',
+    version: '3308c33cbace55ca',
     load: () => import('./programs/108.json').then(m => m.default),
   },
   "Hoops": {
-    version: '317b1d901c8984d3',
+    version: '5f8e6de5d9362240',
     load: () => import('./programs/109.json').then(m => m.default),
   },
   "Peloton": {
@@ -446,15 +446,15 @@ export const CURATED_PROGRAMS: Partial<Record<string, {
     load: () => import('./programs/110.json').then(m => m.default),
   },
   "Ice": {
-    version: 'da9f6a3ae344289f',
+    version: 'c9fc6ea177570d2a',
     load: () => import('./programs/111.json').then(m => m.default),
   },
   "Surf": {
-    version: '1a1939d63d65d68f',
+    version: '9c07d682ab22fdf2',
     load: () => import('./programs/112.json').then(m => m.default),
   },
   "Trail": {
-    version: '3291ac480f2ead61',
+    version: 'bdb7976883990789',
     load: () => import('./programs/113.json').then(m => m.default),
   },
   "Camp": {
@@ -462,7 +462,7 @@ export const CURATED_PROGRAMS: Partial<Record<string, {
     load: () => import('./programs/114.json').then(m => m.default),
   },
   "Library": {
-    version: '58cb4b8f13cff20e',
+    version: '08b789299aff863b',
     load: () => import('./programs/115.json').then(m => m.default),
   },
   "Bookshop": {
@@ -470,7 +470,7 @@ export const CURATED_PROGRAMS: Partial<Record<string, {
     load: () => import('./programs/116.json').then(m => m.default),
   },
   "Vinyl": {
-    version: 'fecb45974ca15a5f',
+    version: '3425587e5066b20f',
     load: () => import('./programs/117.json').then(m => m.default),
   },
   "Dawn": {
@@ -482,7 +482,7 @@ export const CURATED_PROGRAMS: Partial<Record<string, {
     load: () => import('./programs/119.json').then(m => m.default),
   },
   "Storm": {
-    version: '63df95ad447c8985',
+    version: 'e6548f5f29430167',
     load: () => import('./programs/120.json').then(m => m.default),
   },
   "Wind": {
@@ -490,15 +490,15 @@ export const CURATED_PROGRAMS: Partial<Record<string, {
     load: () => import('./programs/121.json').then(m => m.default),
   },
   "Market": {
-    version: '03bac9c6df4d1bba',
+    version: 'e123631caca86d5f',
     load: () => import('./programs/122.json').then(m => m.default),
   },
   "Festival": {
-    version: '2387b6a0a58d3c11',
+    version: '729562dedd81fbc5',
     load: () => import('./programs/123.json').then(m => m.default),
   },
   "Puppets": {
-    version: '536ae72ed1741ce0',
+    version: '7462cb149d507e62',
     load: () => import('./programs/124.json').then(m => m.default),
   },
   "Lakes": {
